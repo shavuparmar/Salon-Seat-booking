@@ -1,0 +1,50 @@
+# FastSalon 💇‍♂️💈
+
+**FastSalon** is a modern and fully responsive salon seat booking web application built using the MERN stack. Currently, only the frontend is developed, but backend development is in progress and will be integrated soon.
+
+---
+
+## 🚀 Project Status
+
+- ✅ Frontend completed using **React + Vite**
+- ⚙️ Backend under development (expected in upcoming months)
+- 🎯 Future updates will include:
+  - Secure user authentication using **JWT** and **bcrypt**
+  - Admin and customer dashboards
+  - Real-time seat booking features
+  - Payment gateway integration
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- ⚛️ React.js
+- ⚡ Vite
+- 💨 Tailwind CSS (optional if you're using it for styling)
+- 📱 Fully responsive design
+
+### Backend (Coming Soon)
+- 🖥️ Node.js + Express.js
+- 🗄️ MongoDB (Database)
+- 🔐 JWT for user authentication
+- 🔑 bcrypt for password hashing
+
+---
+
+## 📁 Folder Structure (Frontend Only for Now)
+
+fastsalon/
+├── public/
+├── src/
+│ ├── assets/
+│ ├── components/
+│ ├── pages/
+│ ├── App.jsx
+│ └── main.jsx
+├── .gitignore
+├── package.json
+├── vite.config.js
+└── README.md
+
+
